@@ -55,7 +55,7 @@ require PROJECT_ROOT . '/fragments/entete.php';
     <ul>
         <li>Prénom : <?= htmlspecialchars($prenom) ?></li>
         <li>Atelier : <?= htmlspecialchars($atelier['titre']) ?></li>
-        <li>Places demandées : <?= $nombre ?></li>
+        <li>Places demandées : <?= htmlspecialchars((string) $nombre) ?></li>
     </ul>
     <p>Cette demande ne réserve pas de place.</p>
 <?php else: ?>
